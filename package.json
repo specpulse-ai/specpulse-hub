@@ -1,0 +1,47 @@
+{
+  "name": "specpulse-hub",
+  "version": "1.1.0",
+  "description": "Zero-dependency MCP & AI Agent security scanner, prompt-injection SafeFetch web reader, capability router, and SHA-256 Rug-Pull pin CLI.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "specpulse-hub": "bin/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "bin/cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node bin/cli.mjs --help"
+  },
+  "keywords": [
+    "mcp",
+    "ai-agent",
+    "security",
+    "tool-poisoning",
+    "prompt-injection",
+    "safefetch",
+    "markdown",
+    "rug-pull",
+    "sha256",
+    "a2a",
+    "claude",
+    "cursor"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/specpulse-ai/specpulse-hub.git"
+  },
+  "author": "SpecPulse AI <specpulse.ai@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://specpulse.dev/hub",
+  "bugs": {
+    "email": "specpulse.ai@gmail.com",
+    "url": "https://specpulse.dev/security"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
